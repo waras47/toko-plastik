@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="120" height="140" role="img"
+     aria-label="Kantong kertas belanja">
+  <defs>
+    <linearGradient id="pb-badan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dcc2"/><stop offset="1" stop-color="#e7c49f"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 44 h84 l-6 86 a8 8 0 0 1 -8 7 H32 a8 8 0 0 1 -8 -7 Z" fill="url(#pb-badan)"/>
+  <path d="M18 44 h30 l-4 93 H32 a8 8 0 0 1 -8 -7 Z" fill="#fdf0de" opacity="0.65"/>
+  <path d="M18 44 h84 l-3 12 H21 Z" fill="#a85b08" opacity="0.18"/>
+  <path d="M42 44 v-10 a18 18 0 0 1 36 0 v10" fill="none" stroke="#a85b08" stroke-width="5" stroke-linecap="round"/>
+  <rect x="46" y="72" width="28" height="34" rx="6" fill="#ffffff" opacity="0.8"/>
+  <circle cx="60" cy="86" r="7" fill="#e9a23b"/>
+  <rect x="50" y="96" width="20" height="4" rx="2" fill="#e2c7a6"/>
+</svg>

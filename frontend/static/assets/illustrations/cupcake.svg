@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 130" width="110" height="130" role="img"
+     aria-label="Cupcake bahan kue">
+  <defs>
+    <linearGradient id="cc-krim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6ea"/><stop offset="1" stop-color="#f6dcc2"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="55" cy="120" rx="36" ry="6" fill="#e7d8c6" opacity="0.6"/>
+  <path d="M26 62 h58 l-8 50 a8 8 0 0 1 -8 6 H42 a8 8 0 0 1 -8 -6 Z" fill="#e9a23b"/>
+  <g fill="#ffffff" opacity="0.5">
+    <rect x="36" y="64" width="6" height="52"/><rect x="52" y="64" width="6" height="52"/>
+    <rect x="68" y="64" width="6" height="52"/>
+  </g>
+  <path d="M26 62 c0 -16 12 -22 14 -30 c6 8 14 6 18 -2 c4 10 14 12 20 6 c4 10 6 18 6 26 Z" fill="url(#cc-krim)"/>
+  <path d="M32 58 c2 -10 10 -14 12 -20 c5 6 12 5 15 -1 c4 8 12 10 17 5 c3 8 5 12 5 16 Z" fill="#ffffff" opacity="0.7"/>
+  <circle cx="55" cy="26" r="7" fill="#dc4444"/>
+  <path d="M55 19 c3 -4 8 -4 8 0 c0 3 -4 4 -8 2 Z" fill="#16a36a"/>
+  <circle cx="40" cy="48" r="2.5" fill="#a85b08"/>
+  <circle cx="70" cy="44" r="2.5" fill="#16a36a"/>
+</svg>

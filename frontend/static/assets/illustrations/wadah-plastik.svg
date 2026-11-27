@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" width="140" height="120" role="img"
+     aria-label="Wadah plastik makanan bertumpuk">
+  <defs>
+    <linearGradient id="wp-kaca" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8f1f6"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="70" cy="110" rx="52" ry="7" fill="#e7d8c6" opacity="0.6"/>
+  <!-- wadah bawah -->
+  <path d="M22 72 h96 l-7 30 a8 8 0 0 1 -8 6 H37 a8 8 0 0 1 -8 -6 Z" fill="url(#wp-kaca)" stroke="#dfe2e7"/>
+  <rect x="18" y="62" width="104" height="12" rx="6" fill="#a85b08"/>
+  <!-- wadah tengah -->
+  <path d="M30 34 h80 l-6 26 a7 7 0 0 1 -7 5 H43 a7 7 0 0 1 -7 -5 Z" fill="url(#wp-kaca)" stroke="#dfe2e7"/>
+  <rect x="26" y="25" width="88" height="11" rx="5.5" fill="#e9a23b"/>
+  <!-- wadah atas -->
+  <path d="M44 8 h52 l-4 15 a6 6 0 0 1 -6 4 H54 a6 6 0 0 1 -6 -4 Z" fill="url(#wp-kaca)" stroke="#dfe2e7"/>
+  <rect x="40" y="2" width="60" height="9" rx="4.5" fill="#16a36a"/>
+  <path d="M38 78 h18 v18 h-18 Z" fill="#ffffff" opacity="0.5"/>
+</svg>

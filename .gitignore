@@ -1,0 +1,28 @@
+# Hasil build
+backend/target/
+backend/static/
+frontend/build/
+frontend/node_modules/
+frontend/.svelte-kit/
+
+# Rahasia
+backend/.env
+
+# Dump database: jangan pernah masuk repositori
+backend/backups/
+
+# Bahan rancangan dan dokumen internal: tidak ikut ke repositori
+design/
+docs/
+tools/
+storeflow-product-mobile/
+/index.html
+/ui_kasir_toko_plastik.html
+/login-illustration.webp
+/PRD — Sistem Toko Plastik & Bahan Kue.md
+*.zip
+
+# Lain-lain
+__pycache__/
+.DS_Store
+.vscode/

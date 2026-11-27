@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200" role="img"
+     aria-label="Ilustrasi toko plastik dan bahan kue">
+  <!-- Ilustrasi toko untuk layar masuk. Dibuat sebagai berkas SVG lokal, bukan
+       gambar dari internet, supaya layar masuk tetap utuh saat toko offline. -->
+  <defs>
+    <linearGradient id="dinding" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fdf6ee"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Latar bulat lembut -->
+  <circle cx="120" cy="96" r="86" fill="#fcefe2"/>
+  <circle cx="186" cy="48" r="14" fill="#f6dcc2"/>
+  <circle cx="48" cy="150" r="9" fill="#f6dcc2"/>
+
+  <!-- Bayangan tanah -->
+  <ellipse cx="120" cy="170" rx="74" ry="9" fill="#e7d8c6" opacity="0.7"/>
+
+  <!-- Badan toko -->
+  <rect x="52" y="74" width="136" height="92" rx="10" fill="url(#dinding)" stroke="#eaecf0"/>
+
+  <!-- Atap -->
+  <path d="M44 74 L120 34 L196 74 Z" fill="#a85b08"/>
+  <path d="M120 34 L196 74 L120 74 Z" fill="#854600"/>
+
+  <!-- Papan nama -->
+  <rect x="94" y="52" width="52" height="16" rx="4" fill="#fcefe2" stroke="#854600" stroke-width="1.5"/>
+  <rect x="100" y="58" width="40" height="3" rx="1.5" fill="#a85b08"/>
+
+  <!-- Tenda bergaris -->
+  <path d="M52 92 h136 v10 a10 10 0 0 1 -10 10 H62 a10 10 0 0 1 -10 -10 Z" fill="#e9a23b"/>
+  <g fill="#ffffff" opacity="0.85">
+    <rect x="66" y="92" width="14" height="20"/>
+    <rect x="94" y="92" width="14" height="20"/>
+    <rect x="122" y="92" width="14" height="20"/>
+    <rect x="150" y="92" width="14" height="20"/>
+  </g>
+
+  <!-- Etalase -->
+  <rect x="64" y="122" width="48" height="34" rx="5" fill="#f2f4f7" stroke="#eaecf0"/>
+  <rect x="70" y="130" width="16" height="8" rx="2" fill="#e9a23b"/>
+  <rect x="90" y="130" width="16" height="8" rx="2" fill="#16a36a"/>
+  <rect x="70" y="142" width="36" height="6" rx="2" fill="#dfe2e7"/>
+
+  <!-- Pintu -->
+  <rect x="126" y="118" width="38" height="48" rx="6" fill="#a85b08"/>
+  <rect x="132" y="124" width="26" height="22" rx="4" fill="#fcefe2"/>
+  <circle cx="156" cy="152" r="2.5" fill="#fcefe2"/>
+
+  <!-- Tumpukan kardus -->
+  <rect x="186" y="136" width="30" height="30" rx="4" fill="#f6dcc2" stroke="#e2c7a6"/>
+  <rect x="186" y="146" width="30" height="4" fill="#e9a23b"/>
+  <rect x="192" y="118" width="22" height="20" rx="4" fill="#fcefe2" stroke="#e2c7a6"/>
+
+  <!-- Tanaman -->
+  <path d="M34 166 h22 l-3 -18 h-16 Z" fill="#a85b08"/>
+  <path d="M45 148 c0 -12 -8 -18 -14 -20 c2 10 6 16 14 20 Z" fill="#16a36a"/>
+  <path d="M45 148 c0 -14 8 -20 15 -22 c-3 11 -7 17 -15 22 Z" fill="#0e7a50"/>
+</svg>

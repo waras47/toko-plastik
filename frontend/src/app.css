@@ -1,0 +1,280 @@
+@import 'tailwindcss';
+
+/* StoreFlow UI 1.0: one source of tokens for every page.
+   The font stack is system-first with Inter in front — not pulled from Google
+   Fonts, so the look holds up while the shop is offline. */
+@theme {
+  /* StoreFlow UI 1.0 — see docs/design-system.md.
+     Colour budget: 70% white + neutral, 20% text and supporting elements,
+     10% accent. Primary is reserved for the single most important action per card/screen. */
+  --font-sans: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-display: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', Menlo, monospace;
+
+  /* Brand */
+  --color-primary: #a85b08;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #854600;        /* hover / pressed */
+  --color-on-primary-container: #ffffff;
+  /* Bright orange from ui_kasir_toko_plastik.html. Only for large surfaces
+     (header gradient, cart total button) whose text is large and bold: on
+     white its ratio is 3.0:1 — enough for large text, not for body text.
+     Buttons and small type keep --color-primary. */
+  --color-primary-bright: #f36b16;
+  --color-primary-bright-dim: #ff8b36;
+  --color-primary-fixed: #fcefe2;            /* soft fill for secondary accent buttons */
+  --color-on-primary-fixed: #8a4a06;
+  --color-primary-fixed-dim: #f6dcc2;
+  --color-on-primary-fixed-variant: #a85b08;
+
+  /* Stock status: safe / low / out */
+  --color-secondary: #16a36a;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e7f6ef;
+  --color-on-secondary-container: #0e7a50;
+  --color-secondary-fixed: #e7f6ef;
+  --color-on-secondary-fixed: #0e7a50;
+  --color-secondary-fixed-dim: #a7e3c7;
+
+  --color-warning: #e9a23b;
+  --color-warning-container: #fdf1de;
+  --color-on-warning-container: #8a5b10;
+
+  --color-error: #dc4444;
+  --color-on-error: #ffffff;
+  --color-error-container: #fdecec;
+  --color-on-error-container: #a62020;
+
+  /* Slate neutrals: no blue or brown cast in the greys */
+  --color-background: #fff7ef;               /* warm cream, the background inside the frame */
+  --color-on-background: #252b36;
+  --color-surface: #fff7ef;
+  --color-on-surface: #252b36;
+  --color-surface-variant: #f2f4f7;
+  --color-on-surface-variant: #667085;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8f9fb;
+  --color-surface-container: #f2f4f7;
+  --color-surface-container-high: #eaecf0;
+  --color-surface-container-highest: #e4e7ec;
+  --color-surface-dim: #eaecf0;
+  --color-inverse-surface: #252b36;
+  --color-inverse-on-surface: #f8f9fb;
+  --color-outline: #98a2b3;
+  --color-outline-variant: #eaecf0;
+
+  /* Neutrals double as the informational colour (payment method, FEFO) */
+  --color-tertiary: #475467;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #344054;
+  --color-on-tertiary-container: #ffffff;
+  --color-tertiary-fixed: #f2f4f7;
+  --color-on-tertiary-fixed: #344054;
+  --color-tertiary-fixed-dim: #e4e7ec;
+  --color-on-tertiary-fixed-variant: #475467;
+
+  /* Spacing: multiples of 4 */
+  --spacing-space-xs: 4px;
+  --spacing-space-sm: 8px;
+  --spacing-space-md: 12px;
+  --spacing-space-lg: 16px;
+  --spacing-space-xl: 24px;
+  --spacing-gutter-sm: 12px;
+  --spacing-gutter: 16px;
+  --spacing-gutter-lg: 20px;
+  --spacing-13: 52px;        /* height of fields and the primary button on the sign-in screen */
+
+  /* Radius: badge 6, button 10, field 12, card 16, sheet 20, modal 24 */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-3xl: 24px;
+
+  /* Typography: nothing that matters sits below 11px */
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--font-weight: 400;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--font-weight: 500;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-body-md: 13px;
+  --text-body-md--line-height: 18px;
+  --text-body-lg: 15px;
+  --text-body-lg--line-height: 22px;
+  --text-headline-sm: 15px;          /* product name */
+  --text-headline-sm--line-height: 20px;
+  --text-headline-sm--font-weight: 600;
+  --text-headline-md: 18px;          /* page title */
+  --text-headline-md--line-height: 24px;
+  --text-headline-md--font-weight: 700;
+  --text-headline-lg: 20px;
+  --text-headline-lg--line-height: 28px;
+  --text-headline-lg--font-weight: 700;
+  --text-numeric: 24px;              /* amount due */
+  --text-numeric--line-height: 30px;
+  --text-numeric--letter-spacing: -0.01em;
+  --text-numeric--font-weight: 700;
+  --text-stock: 18px;                /* stock figure on the product card */
+  --text-stock--line-height: 24px;
+  --text-stock--font-weight: 700;
+}
+
+/* The background outside the 480 px frame is darker than the app background, so
+   on a laptop the phone frame reads as one column rather than a stretched page. */
+@layer base {
+  body {
+    background-color: #f6f3f0;
+  }
+}
+
+/* Status badge: one shape for stock, connection, and other markers.
+   Written as an @utility rather than a class in @layer components, so its
+   colour variants can reuse it through @apply. */
+@utility badge {
+  @apply inline-flex items-center gap-1 rounded-sm px-2 py-0.5 text-label-md font-semibold;
+}
+
+/* 44 px tall buttons: a cashier uses a finger in a hurry, not a precise mouse. */
+@utility btn {
+  @apply inline-flex h-11 items-center justify-center gap-space-sm rounded-md px-space-lg
+         text-label-lg font-semibold whitespace-nowrap transition active:scale-[0.98]
+         disabled:opacity-60 disabled:active:scale-100;
+}
+
+@layer components {
+  /* One primary per card or screen. The rest are secondary, accent, or ghost. */
+  .btn-primary { @apply btn bg-primary text-on-primary hover:bg-primary-container; }
+  .btn-secondary { @apply btn bg-surface-container text-on-surface hover:bg-surface-container-high; }
+  .btn-accent { @apply btn bg-primary-fixed text-on-primary-fixed hover:bg-primary-fixed-dim; }
+  .btn-outline { @apply btn border border-primary bg-surface-container-lowest text-primary hover:bg-primary-fixed; }
+  .btn-ghost { @apply btn text-on-surface-variant hover:bg-surface-container; }
+  .btn-danger { @apply btn bg-error-container text-on-error-container hover:brightness-95; }
+  /* Low-stock filter: a soft yellow fill with a border, not primary — a screen
+     is only allowed one primary button. */
+  .btn-warning-soft {
+    @apply btn border border-warning/40 bg-warning-container text-on-warning-container hover:brightness-95;
+  }
+
+  /* Search box: used on Kasir, Produk, and Kasbon — a field that turns white on
+     focus, with an icon inside it. */
+  .search {
+    @apply flex h-11 items-center gap-space-sm rounded-lg border border-outline-variant
+           bg-surface-container-lowest px-space-md transition focus-within:border-primary
+           focus-within:ring-4 focus-within:ring-primary-fixed;
+  }
+  .search input {
+    @apply h-full w-full bg-transparent text-body-md outline-none placeholder:text-on-surface-variant;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-outline-variant bg-surface-container-lowest
+           px-space-md py-space-sm text-body-lg text-on-surface outline-none transition
+           placeholder:text-on-surface-variant focus:border-primary focus:ring-4 focus:ring-primary-fixed
+           disabled:bg-surface-container disabled:text-on-surface-variant;
+  }
+
+  /* Card: white, a thin line, a very soft shadow. An inventory app should look
+     light, not stacked. */
+  .card {
+    @apply rounded-xl border border-outline-variant bg-surface-container-lowest p-space-lg
+           shadow-[0_4px_14px_rgba(16,24,40,0.08)];
+  }
+  .tile {
+    @apply rounded-xl border border-outline-variant bg-surface-container-lowest p-space-md
+           shadow-[0_4px_14px_rgba(16,24,40,0.08)];
+  }
+  /* Floating modal: the bluntest corner in this system, 24 px, and a deeper
+     shadow than a card so it reads as a layer above the screen. */
+  .modal {
+    @apply w-full max-w-[448px] space-y-space-md rounded-3xl border border-outline-variant
+           bg-surface-container-lowest p-space-lg shadow-[0_16px_40px_rgba(16,24,40,0.16)];
+  }
+  .modal-wrap {
+    @apply fixed inset-0 z-[60] flex items-center justify-center overflow-y-auto bg-black/40 p-gutter;
+  }
+
+  .label { @apply mb-1 block text-label-md text-on-surface-variant; }
+  .kbd {
+    @apply rounded-sm border border-outline-variant bg-surface-container px-1.5 py-0.5
+           text-label-sm text-on-surface-variant;
+  }
+
+  /* White chips with a border; the active one is filled. Follows the category
+     row in ui_kasir_toko_plastik.html — on a cream background the old grey chip
+     barely read as a button. */
+  .chip {
+    @apply rounded-full border border-outline-variant bg-surface-container-lowest px-space-md py-1.5
+           text-label-md whitespace-nowrap text-on-surface-variant transition hover:bg-surface-container;
+  }
+  .chip-active {
+    @apply border-primary bg-primary font-semibold text-on-primary
+           shadow-[0_5px_12px_rgba(168,91,8,0.20)] hover:bg-primary-container;
+  }
+
+  .badge-dot { @apply h-1.5 w-1.5 shrink-0 rounded-full bg-current; }
+  .badge-success { @apply badge bg-secondary-container text-on-secondary-container; }
+  .badge-warning { @apply badge bg-warning-container text-on-warning-container; }
+  .badge-danger { @apply badge bg-error-container text-on-error-container; }
+  .badge-neutral { @apply badge bg-surface-container text-on-surface-variant; }
+
+  /* Full sheet: a narrow screen has no room for a second column. */
+  /* Sheets and modals match the 480 px phone frame, not the width of a monitor. */
+  .sheet {
+    @apply fixed inset-y-0 left-1/2 z-50 flex w-full max-w-[480px] -translate-x-1/2 flex-col bg-surface;
+  }
+  .sheet-head {
+    @apply flex shrink-0 items-center justify-between gap-space-sm border-b border-outline-variant
+           bg-surface-container-lowest px-gutter py-space-md;
+  }
+  .sheet-body { @apply min-h-0 flex-1 space-y-space-md overflow-y-auto px-gutter py-space-lg; }
+  .sheet-foot {
+    @apply shrink-0 space-y-space-sm border-t border-outline-variant bg-surface-container-lowest
+           px-gutter pt-space-md;
+    padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  /* SVG icons from static/assets/icons/ are used as a mask, not as <img>:
+     each icon stays its own file that a designer can swap, but its colour
+     follows `currentColor`, so active/inactive states are set with ordinary
+     text classes — no `filter: invert(...) sepia(...)` acrobatics.
+     Size comes from `h-*` / `w-*` utilities at the point of use. */
+  .ikon {
+    display: inline-block;
+    flex-shrink: 0;
+    background-color: currentColor;
+    -webkit-mask: var(--ikon) center / contain no-repeat;
+    mask: var(--ikon) center / contain no-repeat;
+  }
+
+  .icon-btn {
+    @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-xl transition
+           hover:bg-surface-container;
+  }
+  .step-btn {
+    @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-lg transition
+           active:scale-95;
+  }
+  /* Three-dot menu: the third and fourth actions need not be on screen permanently. */
+  .menu-pop {
+    @apply absolute right-0 top-10 z-20 w-44 overflow-hidden rounded-lg border border-outline-variant
+           bg-surface-container-lowest py-1 shadow-[0_8px_24px_rgba(16,24,40,0.12)];
+  }
+  .menu-item {
+    @apply flex w-full items-center gap-space-sm px-space-md py-space-sm text-left text-body-md
+           text-on-surface hover:bg-surface-container;
+  }
+}
+
+/* Safe from the notch and the phone gesture bar. */
+@utility pt-safe { padding-top: env(safe-area-inset-top, 0px); }
+@utility pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
